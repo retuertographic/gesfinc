@@ -2,7 +2,7 @@
 
 > Gesfinc Canarias es una empresa de administración de fincas y comunidades de propietarios con sede en La Orotava (Tenerife, Canarias). Fundada en 2001, ofrece un servicio integral a más de 300 comunidades: administración, asesoría jurídica, limpieza, mantenimiento, jardinería, seguros, inmobiliaria, certificados electrónicos y certificaciones energéticas.
 
-Datos de contacto: Calle Juan Ortiz de Zárate 6, Edificio Mencey – Local A Peatonal, 38300 La Orotava (Santa Cruz de Tenerife). Teléfono 922 975 075, fax 922 32 50 48, correo info@gesfinc.es. Las comunidades clientes disponen de un área privada (https://cloud.gesfinc.com/), una app para iOS y Android y juntas de propietarios por videoconferencia.
+Datos de contacto: Calle Juan Ortiz de Zárate 6, Edificio Mencey – Local A Peatonal, 38300 La Orotava (Santa Cruz de Tenerife). Teléfono 922 975 075, fax 922 32 50 48, correo info@gesfinc.es. Las comunidades clientes disponen de un área privada a través de la App Gesfinc para iOS y Android, y de juntas de propietarios por videoconferencia.
 
 ## Empresa
 
@@ -32,6 +32,7 @@ Datos de contacto: Calle Juan Ortiz de Zárate 6, Edificio Mencey – Local A Pe
 - [Pedir presupuesto](https://retuertographic.github.io/gesfinc/pedir-presupuesto/): solicitud de presupuesto para una comunidad.
 - [¿Dónde estamos?](https://retuertographic.github.io/gesfinc/donde-estamos/): dirección de la oficina y mapa.
 - [Sala de juntas](https://retuertographic.github.io/gesfinc/sala-de-juntas/): juntas de propietarios por videoconferencia.
+- [Zona privada](https://retuertographic.github.io/gesfinc/zona-privada/): acceso al área privada de clientes con la App Gesfinc.
 - [Comunicación de incidencias](https://retuertographic.github.io/gesfinc/formulario-de-contacto-app/): formulario para comunicar incidencias de la comunidad.
 
 ## Noticias

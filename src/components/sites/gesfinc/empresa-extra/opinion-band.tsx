@@ -169,7 +169,6 @@ export function OpinionBand() {
         ))}
         <h2>Su opinión es muy importante para nosotros</h2>
         <h2 className="gf-ex-opinion-accent">envíenos sus comentarios</h2>
-        {/* Source button: https://gesfinc.com/contactar/ */}
         <a className="gf-ex-opinion-btn" href={withBase("/contactar")}>
           Enviar <Icon name="long-arrow-alt-right" />
         </a>
