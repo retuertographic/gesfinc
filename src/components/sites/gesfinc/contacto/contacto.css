@@ -688,3 +688,86 @@
   }
 }
 /* the source page loses this divider's colour too */
+
+/* ---------- Zona Privada ---------- */
+.gf-zp {
+  padding: 40px 0 10px;
+  text-align: center;
+}
+.gf-zp h2 {
+  font-family: var(--gf-bold);
+  font-size: 32px;
+  line-height: 40px;
+  color: var(--gf-navy);
+}
+.gf-zp p {
+  max-width: 640px;
+  margin: 16px auto 0 !important;
+  font-family: var(--gf-reg);
+  font-size: 18px;
+  line-height: 30px;
+  color: var(--gf-grey);
+}
+.gf-zp a {
+  color: var(--gf-navy);
+  text-decoration: underline;
+}
+
+/* ---------- Buscar ---------- */
+.gf-search-page {
+  max-width: 860px;
+  margin: 50px auto 40px;
+  font-family: var(--gf-reg);
+  color: rgb(31, 33, 36);
+}
+.gf-search-page-form {
+  display: flex;
+  gap: 10px;
+}
+.gf-search-page-form input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid rgb(105, 114, 125);
+  border-radius: 5px;
+  font: 17px var(--gf-reg);
+}
+.gf-search-page-form button {
+  padding: 0 26px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--gf-red);
+  color: #fff;
+  font: 700 16px var(--gf-bold);
+  cursor: pointer;
+}
+.gf-search-page-count {
+  margin: 24px 0 8px !important;
+  color: var(--gf-grey);
+}
+.gf-search-page-list {
+  list-style: none !important;
+  padding: 0 !important;
+}
+.gf-search-page-list li {
+  padding: 18px 0;
+  border-bottom: 1px solid rgb(234, 234, 234);
+}
+.gf-search-page-list a {
+  font: 700 21px/28px var(--gf-bold);
+  color: var(--gf-navy);
+}
+.gf-search-page-list a:hover {
+  color: var(--gf-red);
+}
+.gf-search-page-list p {
+  margin-top: 6px !important;
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--gf-grey);
+}
+.gf-search-page > p a {
+  color: var(--gf-navy);
+  text-decoration: underline;
+}

@@ -1,6 +1,5 @@
 // Content mirrored from https://gesfinc.com/ (home page).
 import { withBase } from "@/lib/base-path";
-export const SOURCE = "https://gesfinc.com";
 export const IMG = withBase("/sites/gesfinc/images");
 
 export type NavItem = {
@@ -59,7 +58,7 @@ export const nav: NavItem[] = [
   },
   { label: "Noticias", href: withBase("/noticias") },
   { label: "Sala de Juntas", href: withBase("/sala-de-juntas") },
-  { label: "Zona Privada", href: "https://cloud.gesfinc.com/" },
+  { label: "Zona Privada", href: withBase("/zona-privada") },
   {
     label: "Contactar",
     href: withBase("/contactar"),
@@ -187,7 +186,7 @@ export const footerNav = [
 ];
 
 export const footerClients = [
-  { label: "Area Privada", href: "https://cloud.gesfinc.com/" },
+  { label: "Área Privada", href: withBase("/zona-privada") },
   { label: "Sala de VideoConferencias", href: withBase("/sala-de-juntas") },
   { label: "Ministerio de Vivienda", href: "http://www.mviv.es/" },
   {

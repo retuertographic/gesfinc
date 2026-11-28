@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Icon } from "./icons";
-import { IMG, nav, SOURCE } from "./data";
+import { IMG, nav } from "./data";
+import { withBase } from "@/lib/base-path";
 
 function Menu() {
   return (
@@ -168,7 +169,7 @@ export function Header({
                 e.target === e.currentTarget && setSearchOpen(false)
               }
             >
-              <form action={SOURCE} method="get" role="search">
+              <form action={withBase("/buscar")} method="get" role="search">
                 <input
                   ref={inputRef}
                   name="s"

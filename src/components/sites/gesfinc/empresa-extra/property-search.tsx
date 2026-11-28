@@ -1,13 +1,13 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { SOURCE } from "../data";
+import { withBase } from "@/lib/base-path";
 
 const range = Array.from({ length: 10 }, (_, i) => String(i + 1));
 
 /**
- * WPCasa "Búsqueda" sidebar form. The listings live in the WordPress database, so the clone submits the
- * same GET query to the real search on gesfinc.com/inmobiliaria/ (the source form posts to its own page).
+ * WPCasa "Búsqueda" sidebar form. It submits to this same page (as the source does); there are no listings
+ * published, so the page shows the "no hay coincidencias" message for any query.
  * "Búsqueda avanzada" reveals the price/sort fields and "Restablecer búsqueda" restores the defaults,
  * as on the source. Ubicación and Clase have no terms on the source, so they only offer the placeholder.
  */
@@ -20,7 +20,7 @@ export function PropertySearch() {
       ref={form}
       className="gf-ex-search"
       method="get"
-      action={`${SOURCE}/inmobiliaria/`}
+      action={withBase("/inmobiliaria")}
     >
       <div className="gf-ex-search-field">
         <input
