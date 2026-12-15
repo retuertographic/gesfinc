@@ -21,7 +21,7 @@ The remaining routes are documented per group:
 | Service details | `/servicios/{limpieza,mantenimiento,jardineria,seguros,certificados-electronicos,certificaciones-energeticas,administrador-de-fincas,servicio-integral,asesoria-juridica-integral}` | `servicio.md` |
 | Legal, posts & forms | `/aviso-legal`, `/politica-privacidad`, `/politica-de-cookies-ue`, `/formulario-de-contacto-app`, `/category/noticias`, the 5 posts | `blog.md` |
 
-Out of scope: `/zoom-meetings/*` (~250 private community meeting pages with join tokens; buttons that pointed there go to `/sala-de-juntas`), `/author/*` (empty archives), and the real site's search, client area (`cloud.gesfinc.com`) and WordPress form handling (forms open a pre-filled email to info@gesfinc.es instead).
+Out of scope: `/zoom-meetings/*` (~250 private community meeting pages with join tokens; buttons that pointed there go to `/sala-de-juntas`), `/author/*` (empty archives), and the real site's search and WordPress form handling (forms open a pre-filled email to info@gesfinc.es instead).
 
 ## Servicios (/servicios)
 

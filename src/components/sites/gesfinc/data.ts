@@ -58,7 +58,6 @@ export const nav: NavItem[] = [
   },
   { label: "Noticias", href: withBase("/noticias") },
   { label: "Sala de Juntas", href: withBase("/sala-de-juntas") },
-  { label: "Zona Privada", href: withBase("/zona-privada") },
   {
     label: "Contactar",
     href: withBase("/contactar"),
@@ -186,7 +185,6 @@ export const footerNav = [
 ];
 
 export const footerClients = [
-  { label: "Área Privada", href: withBase("/zona-privada") },
   { label: "Sala de VideoConferencias", href: withBase("/sala-de-juntas") },
   { label: "Ministerio de Vivienda", href: "http://www.mviv.es/" },
   {

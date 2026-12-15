@@ -27,7 +27,6 @@ export const ROUTES = [
   "/pedir-presupuesto",
   "/donde-estamos",
   "/sala-de-juntas",
-  "/zona-privada",
   "/formulario-de-contacto-app",
   "/noticias",
   "/category/noticias",
