@@ -689,30 +689,6 @@
 }
 /* the source page loses this divider's colour too */
 
-/* ---------- Zona Privada ---------- */
-.gf-zp {
-  padding: 40px 0 10px;
-  text-align: center;
-}
-.gf-zp h2 {
-  font-family: var(--gf-bold);
-  font-size: 32px;
-  line-height: 40px;
-  color: var(--gf-navy);
-}
-.gf-zp p {
-  max-width: 640px;
-  margin: 16px auto 0 !important;
-  font-family: var(--gf-reg);
-  font-size: 18px;
-  line-height: 30px;
-  color: var(--gf-grey);
-}
-.gf-zp a {
-  color: var(--gf-navy);
-  text-decoration: underline;
-}
-
 /* ---------- Buscar ---------- */
 .gf-search-page {
   max-width: 860px;
